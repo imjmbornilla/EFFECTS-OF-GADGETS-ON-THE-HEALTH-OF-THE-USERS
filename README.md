@@ -21,3 +21,12 @@ While gadgets provide convenience, connectivity, and entertainment, excessive us
 Data Analysis Tools (Excel, Python for statistical processing).
 Documentation Tools (MS Word, Google Docs) – for report writing and organization.
 
+# SCREENSHOTS OF ALL THE POSSIBLE PROGRAM OUTPUT
+<img width="715" height="364" alt="image" src="https://github.com/user-attachments/assets/0e905095-dc02-4959-ada6-1a9fced3bb03" />
+<img width="676" height="698" alt="image" src="https://github.com/user-attachments/assets/3d56c5f8-5e95-490d-b8a7-0e6c68d7ef93" />
+
+
+
+
+
+
